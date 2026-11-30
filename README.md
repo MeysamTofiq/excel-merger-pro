@@ -51,3 +51,13 @@ Python · openpyxl · PyQt5
 pip install PyQt5 openpyxl
 python excel_merger_pro.py
 ```
+
+---
+
+## ⬇️ دانلود نسخه اجرایی ویندوز (بدون نصب)
+
+فایل EXE آماده را از [بخش Releases](https://github.com/MeysamTofiq/excel-merger-pro/releases/latest) دانلود کنید — بدون نیاز به نصب پایتون یا هیچ پیش‌نیازی.
+
+## ⬇️ Download the ready-to-run EXE
+
+Grab the standalone Windows executable from [Releases](https://github.com/MeysamTofiq/excel-merger-pro/releases/latest) — no Python installation required.
